@@ -42,3 +42,4 @@ Stabilitas hasil: rata-rata Adjusted Rand Index 0,995 pada 5 seed berbeda.
 # kmeans
 # kmeans
 # kmeans
+# kmeans
